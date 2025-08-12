@@ -31,7 +31,7 @@ Additionally new menus and menu items can be added/edited/deleted
 through Django admin page. To do that, first create a superuser with 
 `python manage.py createsuperuser` and log in to admin panel. There you can
 add new menus on Menu page and then draw them by adding `{% draw_menu 'menu_slug %}` to
-`templates/home.html` file. In order for menu to have items in it add MenuItem objects
+`templates/index.html` file. In order for menu to have items in it add MenuItem objects
 related to this menu. Any MenuItem must have either url or named url to be added.
 An active menu item is determined based on URL if current page. Path to active item and
 the first level after active item are unfolded. If you click in item you goу
